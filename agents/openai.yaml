@@ -1,0 +1,4 @@
+interface:
+  display_name: "全题材网文写作"
+  short_description: "从创意、大纲、正文到审稿连载的全题材中文网文写作工作台"
+  default_prompt: "Use $write-web-novels to turn my story idea into a complete web-novel outline and opening chapters."
